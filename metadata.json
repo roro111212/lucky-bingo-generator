@@ -1,0 +1,6 @@
+
+{
+  "name": "럭키 빙고 생성기",
+  "description": "숫자 범위를 지정하여 5x5, 6x6, 7x7 맞춤형 빙고판을 자동으로 생성하는 전문적인 빙고 앱입니다.",
+  "requestFramePermissions": []
+}
